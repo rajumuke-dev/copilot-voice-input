@@ -9,6 +9,8 @@
 [![IntelliJ](https://img.shields.io/badge/IntelliJ%20IDEA-2026.2%2B-blue)](#requirements)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Stars](https://img.shields.io/github/stars/rajumuke-dev/copilot-voice-input?style=social)](https://github.com/rajumuke-dev/copilot-voice-input)
+[![Forks](https://img.shields.io/github/forks/rajumuke-dev/copilot-voice-input)](https://github.com/rajumuke-dev/copilot-voice-input/network/members)
+[![Issues](https://img.shields.io/github/issues/rajumuke-dev/copilot-voice-input)](https://github.com/rajumuke-dev/copilot-voice-input/issues)
 
 </div>
 
@@ -95,3 +97,14 @@ Ideas? [Open an issue](https://github.com/rajumuke-dev/copilot-voice-input/issue
 ## Known limitations
 Tested with synthetic speech and unit tests; behaviour with real microphones and accents may vary.
 The mic icon is from [Lucide](https://lucide.dev) (ISC); see `NOTICE.md`.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#rajumuke-dev/copilot-voice-input&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rajumuke-dev/copilot-voice-input&type=Date&theme=dark" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rajumuke-dev/copilot-voice-input&type=Date" />
+  </picture>
+</a>
+
+If you find this project useful, please ⭐ star the repo, it helps others discover it.
